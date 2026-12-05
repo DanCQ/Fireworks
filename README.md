@@ -1,5 +1,7 @@
 # Fireworks
 
+**Live site:** [https://dancq.github.io/Fireworks/](https://dancq.github.io/Fireworks/)
+
 An HTML5 Canvas Fireworks display.
 
 <a href="https://fireworks-6tv.pages.dev">Fireworks</a>
